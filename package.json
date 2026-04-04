@@ -1,0 +1,20 @@
+{
+  "name": "student-dropout-prediction",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "api",
+    "admin",
+    "user"
+  ],
+  "resolutions": {
+    "lucide-react": "0.535.0"
+  },
+  "scripts": {
+    "dev:api": "yarn workspace api-student-dropout-prediction dev",
+    "dev:admin": "yarn workspace admin-student-dropout-prediction dev",
+    "dev:user": "yarn workspace user-student-dropout-prediction dev",
+    "dev:ml": "cd ml-service && source venv/bin/activate && uvicorn main:app --host 0.0.0.0 --port 8000 --reload",
+    "install:all": "yarn install && cd ml-service && pip install -r requirements.txt"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "accuracy": 0.8133333333333334,
+  "f1_score": 0.6995708154506438,
+  "auc_roc": 0.8743119934472413,
+  "feature_columns": [
+    "gpa",
+    "gpa_semester1",
+    "gpa_semester2",
+    "total_credits_earned",
+    "total_credits_required",
+    "credit_completion_rate",
+    "failed_subjects",
+    "retake_subjects",
+    "absent_sessions",
+    "warning_count",
+    "has_scholarship",
+    "tuition_debt",
+    "tuition_debt_amount",
+    "is_policy_student",
+    "is_poverty_household",
+    "gender",
+    "residence_type",
+    "enrollment_year",
+    "current_semester"
+  ],
+  "n_train": 12000,
+  "n_test": 3000,
+  "dropout_rate": 0.27946666666666664,
+  "model_version": "xgboost_v1"
+}
